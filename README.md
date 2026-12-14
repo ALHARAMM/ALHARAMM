@@ -1,4 +1,4 @@
-<h2 align="left">Hi there, I'm a Senior Offensive Security Engineer and Red Teamer specializing in authorized security assessments, adversary emulation, and practical security research. I help organizations uncover weaknesses, validate defenses, and improve their security posture.</h2>
+<h2 align="left">Hi, I’m Omar Ramadan, a Senior Offensive Security Engineer and Red Teamer. I conduct authorized security assessments, emulate real-world adversary tactics, and perform security research to uncover weaknesses and help organizations strengthen their defenses.</h2>
 
 ###
 
