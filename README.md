@@ -1,4 +1,4 @@
-<h2 align="left">Senior Offensive Security Engineer and Red Teamer specializing in authorized security assessments, adversary emulation, and practical security research. I help organizations uncover weaknesses, validate defenses, and improve their security posture.</h2>
+<h2 align="left">Hi there, I'm a Senior Offensive Security Engineer and Red Teamer specializing in authorized security assessments, adversary emulation, and practical security research. I help organizations uncover weaknesses, validate defenses, and improve their security posture.</h2>
 
 ###
 
@@ -30,13 +30,6 @@
 
 ###
 
-<div align="center">
-  <a href="https://www.facebook.com/share/16Drz8qGS9/?mibextid=wwXIfr" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="facebook logo"  />
-  </a>
-  <a href="https://www.instagram.com/alharammm/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="instagram logo"  />
-  </a>
   <a href="https://www.linkedin.com/in/omar-ahmed-a6a021252/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
   </a>
