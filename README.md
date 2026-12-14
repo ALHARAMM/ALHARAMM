@@ -16,14 +16,6 @@ security research to uncover weaknesses and help organizations strengthen their 
 
 ###
 
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ALHARAMM&hide_border=true&background=0d1117&stroke=9FEF00&ring=9FEF00&fire=9FEF00&currStreakLabel=9FEF00&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="streak" />
-
-</div>
-
-###
-
 <h3 align="center">Operational Focus</h3>
 
 <p align="center">
