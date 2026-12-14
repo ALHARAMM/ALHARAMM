@@ -16,17 +16,18 @@ security research to uncover weaknesses and help organizations strengthen their 
 
 ###
 
+<h3 align="center">📊 Stats</h3>
+
 <div align="center">
 
-<a href="https://www.linkedin.com/in/omar-ahmed-a6a021252/" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="38" alt="linkedin" />
-</a>
-<a href="https://tryhackme.com/p/omarahmed600" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=TryHackMe&logo=tryhackme&label=&color=212c42&logoColor=88cc14&labelColor=&style=for-the-badge" height="38" alt="tryhackme" />
-</a>
-<a href="https://app.hackthebox.com/profile/3131215" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=Hack%20The%20Box&logo=hackthebox&label=&color=9FEF00&logoColor=000000&labelColor=141d2b&style=for-the-badge" height="38" alt="hackthebox" />
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ALHARAMM&show_icons=true&hide_border=true&title_color=9FEF00&icon_color=9FEF00&text_color=c9d1d9&bg_color=0d1117" alt="github stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ALHARAMM&layout=compact&hide_border=true&title_color=9FEF00&text_color=c9d1d9&bg_color=0d1117" alt="top languages" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ALHARAMM&hide_border=true&background=0d1117&stroke=9FEF00&ring=9FEF00&fire=9FEF00&currStreakLabel=9FEF00&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="streak" />
 
 </div>
 
