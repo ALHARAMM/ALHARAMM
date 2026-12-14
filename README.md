@@ -1,4 +1,4 @@
-<h2 align="left">👋 Hi there! I'm Omar (a.k.a. ALHARAM)<br><br>I'm a Cybersecurity Researcher, Ethical Hacker, Penetration Tester, Bug Bounty Hunter, Malware Developer, and SOC Analyst from Egypt. I specialize in offensive security, including ethical hacking, exploit vulnerabilities, and red teaming.  <br><br>🔹 Passionate about uncovering vulnerabilities and securing systems  <br>🔹 Skilled in penetration testing, network security, and exploit research  <br>🔹 Experienced in bug bounty hunting, adversary simulation, and security operations  <br><br>Always exploring new attack vectors, refining my skills, and contributing to the security community.  <br><br>🚀 Let's connect and make the digital world more secure!</h2>
+<h2 align="left">Senior Offensive Security Engineer and Red Teamer specializing in authorized security assessments, adversary emulation, and practical security research. I help organizations uncover weaknesses, validate defenses, and improve their security posture.</h2>
 
 ###
 
