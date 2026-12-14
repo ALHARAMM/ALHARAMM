@@ -1,4 +1,4 @@
-<h2 align="left">Hi, I’m Omar Ramadan, a Senior Offensive Security Engineer and Red Teamer. I conduct authorized security assessments, emulate real-world adversary tactics, and perform security research to uncover weaknesses and help organizations strengthen their defenses.</h2>
+<h2 align="left">Hi, I’m Omar Ramadan, a Senior Offensive Security Engineer. I conduct authorized security assessments, emulate real-world adversary tactics, and perform security research to uncover weaknesses and help organizations strengthen their defenses.</h2>
 
 ###
 
@@ -10,7 +10,7 @@
 
 ###
 
-<h2 align="center">Hi, I’m Omar Ramadan — Senior Offensive Security Engineer & Red Teamer</h2>
+<h2 align="center">Hi, I’m Omar Ramadan — Senior Offensive Security Engineer</h2>
 
 <p align="center">
 I conduct authorized security assessments, emulate real-world adversary tactics, and perform security research to uncover weaknesses and help organizations strengthen their defenses.
@@ -55,7 +55,7 @@ I conduct authorized security assessments, emulate real-world adversary tactics,
   <a href="https://tryhackme.com/p/omarahmed600" target="_blank">
     <img src="https://img.shields.io/static/v1?message=TryHackMe&logo=tryhackme&label=&color=212c42&logoColor=88cc14&labelColor=&style=for-the-badge" height="40" alt="tryhackme logo"  />
   </a>
-  <a href="https://app.hackthebox.com/profile/<YOUR_HTB_ID>" target="_blank">
+  <a href="https://app.hackthebox.com/users/3131215" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Hack%20The%20Box&logo=hackthebox&label=&color=9FEF00&logoColor=000000&labelColor=141d2b&style=for-the-badge" height="40" alt="hackthebox logo"  />
   </a>
 </div>
