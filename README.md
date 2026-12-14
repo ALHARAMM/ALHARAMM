@@ -16,15 +16,6 @@ security research to uncover weaknesses and help organizations strengthen their 
 
 ###
 
-<h3 align="center">Stats</h3>
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ALHARAMM&show_icons=true&hide_border=true&title_color=9FEF00&icon_color=9FEF00&text_color=c9d1d9&bg_color=0d1117" alt="github stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ALHARAMM&layout=compact&hide_border=true&title_color=9FEF00&text_color=c9d1d9&bg_color=0d1117" alt="top languages" />
-
-</div>
-
 <div align="center">
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ALHARAMM&hide_border=true&background=0d1117&stroke=9FEF00&ring=9FEF00&fire=9FEF00&currStreakLabel=9FEF00&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="streak" />
