@@ -16,7 +16,7 @@ security research to uncover weaknesses and help organizations strengthen their 
 
 ###
 
-<h3 align="center">📊 Stats</h3>
+<h3 align="center">Stats</h3>
 
 <div align="center">
 
@@ -33,7 +33,7 @@ security research to uncover weaknesses and help organizations strengthen their 
 
 ###
 
-<h3 align="center">⚔️ Operational Focus</h3>
+<h3 align="center">Operational Focus</h3>
 
 <p align="center">
 <code>Adversary Simulation</code> &nbsp; <code>Active Directory Attacks</code> &nbsp; <code>C2 Development</code> &nbsp; <code>EDR / AV Evasion</code><br>
@@ -42,7 +42,7 @@ security research to uncover weaknesses and help organizations strengthen their 
 
 ###
 
-<h3 align="center">🧰 Arsenal</h3>
+<h3 align="center">Arsenal</h3>
 
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="48" alt="python" />
@@ -80,7 +80,7 @@ security research to uncover weaknesses and help organizations strengthen their 
 
 ###
 
-<h3 align="center">📊 Stats</h3>
+<h3 align="center">Stats</h3>
 
 <div align="center">
 
